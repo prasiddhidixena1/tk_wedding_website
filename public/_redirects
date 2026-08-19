@@ -1,0 +1,3 @@
+# SPA fallback: all routes serve index.html so React Router works
+# Needed for /admin, /portfolio, /stories/*, etc.
+/*    /index.html   200
